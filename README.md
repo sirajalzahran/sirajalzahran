@@ -1,28 +1,36 @@
-<p align="center">
+<p>
 <picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="art/hero-mobile-dark.svg"><source media="(max-width: 700px)" srcset="art/hero-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="art/hero-dark.svg"><img src="art/hero-light.svg" width="100%" align="top" alt="Siraj AL Zahran, Software Engineer"></picture>
 </p>
 
-<p align="center">
-<a href="https://sirajalzahran.com"><img src="art/portfolio.svg" height="46" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/sirajalzahran/"><img src="art/linkedin.svg" height="46" alt="LinkedIn"></a>
+<p>
+<a href="https://sirajalzahran.com"><img src="art/portfolio.svg" height="32" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/sirajalzahran/"><img src="art/linkedin.svg" height="32" alt="LinkedIn"></a>
 </p>
 
 > Software is not what I do, it's how I think. I architect systems, solve problems, and ship clean, tested, well-documented code because I genuinely love every layer of the process. From the first idea to the final deploy, I go deep. **The details are where great software lives.**
 
-<p align="center">
-<picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="art/tech-mobile-dark.svg"><source media="(max-width: 700px)" srcset="art/tech-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="art/tech-dark.svg"><img src="art/tech-light.svg" width="744" align="top" alt="React, Next.js, TypeScript, Python, Laravel, Node.js, NestJS, React Native, PostgreSQL, MySQL, MongoDB, Docker, AWS"></picture>
+<p>
+<picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="art/tech-mobile-dark.svg"><source media="(max-width: 700px)" srcset="art/tech-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="art/tech-dark.svg"><img src="art/tech-light.svg" width="100%" align="top" alt="React, Next.js, TypeScript, Python, Laravel, Node.js, NestJS, React Native, PostgreSQL, MySQL, MongoDB, Docker, AWS"></picture>
 </p>
 
 ## What I'm Building
 
-<p align="center">
-<a href="https://www.habit-rabbit.org/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="art/habit-rabbit-mobile-dark.svg"><source media="(max-width: 700px)" srcset="art/habit-rabbit-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="art/habit-rabbit-dark.svg"><img src="art/habit-rabbit-light.svg" width="744" align="top" alt="Habit Rabbit: Turn daily habits into lasting routines, kids prove their effort and earn real money, controlled entirely by parents"></picture></a><br><picture><source media="(prefers-color-scheme: dark)" srcset="art/artisan-dark.svg"><img src="art/artisan-light.svg" width="372" align="top" alt="Artisan: AI agents for test generation, documentation, and code analysis — built for engineers who ship"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="art/flossy-dark.svg"><img src="art/flossy-light.svg" width="372" align="top" alt="Flossy: Local-first mobile finance app — track spending, set goals, and plan savings with full privacy, no cloud required"></picture>
+<p>
+<a href="https://www.habit-rabbit.org/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="art/habit-rabbit-mobile-dark.svg"><source media="(max-width: 700px)" srcset="art/habit-rabbit-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="art/habit-rabbit-dark.svg"><img src="art/habit-rabbit-light.svg" width="100%" align="top" alt="Habit Rabbit: Turn daily habits into lasting routines, kids prove their effort and earn real money, controlled entirely by parents"></picture></a>
+<picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="art/artisan-mobile-dark.svg"><source media="(max-width: 700px)" srcset="art/artisan-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="art/artisan-dark.svg"><img src="art/artisan-light.svg" width="100%" align="top" alt="Artisan: AI agents for test generation, documentation, and code analysis — built for engineers who ship"></picture>
+<picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="art/flossy-mobile-dark.svg"><source media="(max-width: 700px)" srcset="art/flossy-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="art/flossy-dark.svg"><img src="art/flossy-light.svg" width="100%" align="top" alt="Flossy: Local-first mobile finance app — track spending, set goals, and plan savings with full privacy, no cloud required"></picture>
 </p>
 
 ## Products I've Built
 
-<p align="center">
-<picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="art/events-mobile-dark.svg"><source media="(max-width: 700px)" srcset="art/events-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="art/events-dark.svg"><img src="art/events-light.svg" width="744" align="top" alt="Event Management Platform: 2D hall seating architecture, WhatsApp invitation automation, and real-time reservation tracking"></picture><br><a href="https://qaemah.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="art/qaemah-dark.svg"><img src="art/qaemah-light.svg" width="372" align="top" alt="Qaemah: No-code storefront builder with WhatsApp ordering, custom branding, and Arabic/English RTL support"></picture></a><a href="https://www.suppliary.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="art/suppliary-dark.svg"><img src="art/suppliary-light.svg" width="372" align="top" alt="Suppliary: Enterprise supplier management — onboarding, verification, team collaboration, and smart analytics in one platform"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="art/greenav-dark.svg"><img src="art/greenav-light.svg" width="372" align="top" alt="Greenav: Waste operations platform for route-bin management, dispatch tracking, and real-time dashboard"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="art/construction-dark.svg"><img src="art/construction-light.svg" width="372" align="top" alt="Construction Management App: Mobile app for site tracking, task management, and crew coordination (Cube Contracting)"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="art/attendance-dark.svg"><img src="art/attendance-light.svg" width="372" align="top" alt="Student Attendance System: Desktop app for attendance tracking with automated reports and analytics"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="art/smsp-dark.svg"><img src="art/smsp-light.svg" width="372" align="top" alt="SMSP: Services management platform for electricity providers and generator owners, with subscription modules and access control"></picture>
+<p>
+<picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="art/events-mobile-dark.svg"><source media="(max-width: 700px)" srcset="art/events-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="art/events-dark.svg"><img src="art/events-light.svg" width="100%" align="top" alt="Event Management Platform: 2D hall seating architecture, WhatsApp invitation automation, and real-time reservation tracking"></picture>
+<a href="https://qaemah.com/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="art/qaemah-mobile-dark.svg"><source media="(max-width: 700px)" srcset="art/qaemah-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="art/qaemah-dark.svg"><img src="art/qaemah-light.svg" width="100%" align="top" alt="Qaemah: No-code storefront builder with WhatsApp ordering, custom branding, and Arabic/English RTL support"></picture></a>
+<a href="https://www.suppliary.com/"><picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="art/suppliary-mobile-dark.svg"><source media="(max-width: 700px)" srcset="art/suppliary-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="art/suppliary-dark.svg"><img src="art/suppliary-light.svg" width="100%" align="top" alt="Suppliary: Enterprise supplier management — onboarding, verification, team collaboration, and smart analytics in one platform"></picture></a>
+<picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="art/greenav-mobile-dark.svg"><source media="(max-width: 700px)" srcset="art/greenav-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="art/greenav-dark.svg"><img src="art/greenav-light.svg" width="100%" align="top" alt="Greenav: Waste operations platform for route-bin management, dispatch tracking, and real-time dashboard"></picture>
+<picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="art/construction-mobile-dark.svg"><source media="(max-width: 700px)" srcset="art/construction-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="art/construction-dark.svg"><img src="art/construction-light.svg" width="100%" align="top" alt="Construction Management App: Mobile app for site tracking, task management, and crew coordination (Cube Contracting)"></picture>
+<picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="art/attendance-mobile-dark.svg"><source media="(max-width: 700px)" srcset="art/attendance-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="art/attendance-dark.svg"><img src="art/attendance-light.svg" width="100%" align="top" alt="Student Attendance System: Desktop app for attendance tracking with automated reports and analytics"></picture>
+<picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="art/smsp-mobile-dark.svg"><source media="(max-width: 700px)" srcset="art/smsp-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="art/smsp-dark.svg"><img src="art/smsp-light.svg" width="100%" align="top" alt="SMSP: Services management platform for electricity providers and generator owners, with subscription modules and access control"></picture>
 </p>
 
 ## [The Lab](https://www.sirajalzahran.com/lab)
@@ -123,8 +131,8 @@ I believe knowledge compounds when it's shared. My writing goes beyond surface-l
 
 **Active Series**
 
-<p align="center">
-<a href="https://www.sirajalzahran.com/lab/deep-dives"><picture><source media="(prefers-color-scheme: dark)" srcset="art/series-react-dark.svg"><img src="art/series-react-light.svg" width="372" align="top" alt="ReactJS Series: From zero to component thinking. JSX, props, state, and the React mental model (4 parts · in progress)"></picture></a><a href="https://www.sirajalzahran.com/lab/deep-dives"><picture><source media="(prefers-color-scheme: dark)" srcset="art/series-claude-dark.svg"><img src="art/series-claude-light.svg" width="372" align="top" alt="Claude Code Series: From first run to multi-agent pipelines, MCP integrations, and CI/CD automation (7 parts · in progress)"></picture></a>
+<p>
+<a href="https://www.sirajalzahran.com/lab/deep-dives"><picture><source media="(prefers-color-scheme: dark)" srcset="art/series-react-dark.svg"><img src="art/series-react-light.svg" width="300" align="top" alt="ReactJS Series: From zero to component thinking. JSX, props, state, and the React mental model (4 parts · in progress)"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.sirajalzahran.com/lab/deep-dives"><picture><source media="(prefers-color-scheme: dark)" srcset="art/series-claude-dark.svg"><img src="art/series-claude-light.svg" width="300" align="top" alt="Claude Code Series: From first run to multi-agent pipelines, MCP integrations, and CI/CD automation (7 parts · in progress)"></picture></a>
 </p>
 
 **Recent Articles**
@@ -144,13 +152,13 @@ Pick a color and submit the issue it opens. A layer with your name drops onto th
 
 <!-- tower:start -->
 <p align="center">
-<a href="https://github.com/sirajalzahran/sirajalzahran/issues/new?title=layer%3A%20sky&body=Press%20the%20green%20button%20to%20drop%20your%20layer."><img src="art/pick-sky.svg" width="56" alt="Add a sky layer"></a>
-<a href="https://github.com/sirajalzahran/sirajalzahran/issues/new?title=layer%3A%20blue&body=Press%20the%20green%20button%20to%20drop%20your%20layer."><img src="art/pick-blue.svg" width="56" alt="Add a blue layer"></a>
-<a href="https://github.com/sirajalzahran/sirajalzahran/issues/new?title=layer%3A%20navy&body=Press%20the%20green%20button%20to%20drop%20your%20layer."><img src="art/pick-navy.svg" width="56" alt="Add a navy layer"></a>
+<a href="https://github.com/sirajalzahran/sirajalzahran/issues/new?title=layer%3A%20sky&body=Press%20the%20green%20button%20to%20drop%20your%20layer."><img src="art/pick-sky.svg" width="36" alt="Add a sky layer"></a>
+<a href="https://github.com/sirajalzahran/sirajalzahran/issues/new?title=layer%3A%20blue&body=Press%20the%20green%20button%20to%20drop%20your%20layer."><img src="art/pick-blue.svg" width="36" alt="Add a blue layer"></a>
+<a href="https://github.com/sirajalzahran/sirajalzahran/issues/new?title=layer%3A%20navy&body=Press%20the%20green%20button%20to%20drop%20your%20layer."><img src="art/pick-navy.svg" width="36" alt="Add a navy layer"></a>
 </p>
 
 <p align="center">
-<img src="art/tower-0.svg" width="300" alt="Tower of visitor layers">
+<img src="art/tower-0.svg" width="180" alt="Tower of visitor layers">
 <br>No visitors yet. The first layer is yours.
 </p>
 <!-- tower:end -->
