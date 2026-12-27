@@ -1,0 +1,24 @@
+name: Visitor tower
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: tower
+jobs:
+  play:
+    if: startsWith(github.event.issue.title, 'layer:')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 .github/scripts/tower.py play
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
